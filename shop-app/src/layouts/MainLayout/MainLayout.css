@@ -1,0 +1,27 @@
+.navbar-item.is-active {
+    font-weight: 700;
+    box-shadow: inset 0 -3px 0 currentColor;
+}
+
+/* Кнопка "гамбургер" — кольору тексту меню */
+.navbar-burger {
+    color: inherit;
+}
+
+.hero {
+    border-radius: var(--bulma-radius-large);
+}
+
+.is-loading {
+    opacity: 0.5;
+    pointer-events: none;
+}
+
+.page-progress {
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 9999;
+    margin: 0;
+    height: 4px;
+}
